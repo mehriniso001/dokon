@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f7f5f0">
+<title>MOON — Online Store</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="announcement">
+YANGI MAVSUM — 20% GACHA CHEGIRMA · BUYURTMALAR UCHUN BEPUL YETKAZISH
+</div>
+
+<header class="navbar">
+  <a class="logo" href="#">MOON<span>.</span></a>
+
+  <nav class="navlinks" id="navlinks">
+    <a href="#home">Bosh sahifa</a>
+    <a href="#categories">Kategoriyalar</a>
+    <a href="#shop">Do‘kon</a>
+    <a href="#about">Biz haqimizda</a>
+  </nav>
+
+  <div class="nav-actions">
+    <button class="icon-btn menu-toggle" id="menuBtn">☰</button>
+    <button class="icon-btn" id="cartBtn">
+      ♧<span class="count" id="cartCount">0</span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="eyebrow">Yangi kolleksiya · 2026</div>
+    <h1>Oddiylikda<br>go‘zallik bor.</h1>
+    <p>
+      Har bir kuningizga nafislik qo‘shadigan zamonaviy tanlovlar.
+      O‘zingizga mos uslubni MOON bilan kashf eting.
+    </p>
+    <a class="primary-btn" href="#shop">
+      Xaridni boshlash <span>→</span>
+    </a>
+  </div>
+  <div class="hero-dots"><i></i><i></i><i></i></div>
+</section>
+
+<section class="section reveal" id="categories">
+  <div class="section-head">
+    <div>
+      <div class="eyebrow">Bizning tanlov</div>
+      <h2>Kategoriyalar</h2>
+    </div>
+    <p>Har bir did va har bir kayfiyat uchun o‘ylab tanlangan mahsulotlar.</p>
+  </div>
+
+  <div class="categories">
+    <a class="category" href="#shop" data-category="Kiyim">
+      <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=700&q=80" alt="Kiyim">
+      <span>Kiyimlar ↗</span>
+    </a>
+
+    <a class="category" href="#shop" data-category="Aksessuar">
+      <img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=700&q=80" alt="Aksessuar">
+      <span>Aksessuarlar ↗</span>
+    </a>
+
+    <a class="category" href="#shop" data-category="Parvarish">
+      <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=80" alt="Parvarish">
+      <span>Parvarish ↗</span>
+    </a>
+
+    <a class="category" href="#shop" data-category="Uy uchun">
+      <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=700&q=80" alt="Uy buyumlari">
+      <span>Uy uchun ↗</span>
+    </a>
+  </div>
+</section>
+
+<section class="section products-section" id="shop">
+
+  <div class="section-head reveal">
+    <div>
+      <div class="eyebrow">Siz uchun saralandi</div>
+      <h2>Ommabop mahsulotlar</h2>
+    </div>
+    <p>Sifat, qulaylik va nafis dizayn — barchasi bir joyda.</p>
+  </div>
+
+  <div class="toolbar reveal">
+    <div class="filters" id="filters">
+      <button class="filter active" data-filter="Barchasi">Barchasi</button>
+      <button class="filter" data-filter="Kiyim">Kiyim</button>
+      <button class="filter" data-filter="Aksessuar">Aksessuar</button>
+      <button class="filter" data-filter="Parvarish">Parvarish</button>
+      <button class="filter" data-filter="Uy uchun">Uy uchun</button>
+    </div>
+
+    <input class="search" id="search" type="search" placeholder="Mahsulot qidirish..." aria-label="Mahsulot qidirish">
+  </div>
+
+  <div class="product-grid" id="productGrid"></div>
+</section>
+
+<section class="promo reveal" id="about">
+  <div class="promo-copy">
+    <div class="eyebrow">MOON tanlovi</div>
+    <h2>O‘zingizga sovg‘a qiling.</h2>
+    <p>
+      Biz sizga kundalik hayotni yanada chiroyli qiladigan,
+      did bilan tanlangan mahsulotlarni taqdim etamiz.
+      Har bir kichik detal muhim.
+    </p>
+    <a href="#shop" class="primary-btn" style="width:max-content;margin-top:15px">
+      Kolleksiyani ko‘rish →
+    </a>
+  </div>
+
+  <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1000&q=85" alt="MOON kolleksiyasi">
+</section>
+
+<section class="benefits reveal">
+
+  <div class="benefit">
+    <div class="benefit-icon">✧</div>
+    <h3>Sifatli tanlov</h3>
+    <p>Har bir mahsulot did va sifat mezonlari asosida tanlanadi.</p>
+  </div>
+
+  <div class="benefit">
+    <div class="benefit-icon">♡</div>
+    <h3>E’tiborli xizmat</h3>
+    <p>Sizning qulayligingiz va mamnunligingiz biz uchun muhim.</p>
+  </div>
+
+  <div class="benefit">
+    <div class="benefit-icon">⌁</div>
+    <h3>Qulay yetkazish</h3>
+    <p>Buyurtmangizni xavfsiz va qulay tarzda qabul qiling.</p>
+  </div>
+
+</section>
+
+<section class="newsletter">
+  <div class="eyebrow">MOON yangiliklari</div>
+  <h2>Yangiliklardan xabardor bo‘ling</h2>
+  <p>Yangi kolleksiyalar va maxsus takliflarni birinchilardan bo‘lib bilib oling.</p>
+
+  <form class="newsletter-form" id="newsForm">
+    <input type="email" placeholder="Email manzilingiz" required>
+    <button type="submit">OBUNA BO‘LISH</button>
+  </form>
+</section>
+
+</main>
+
+<footer class="footer">
+  <a class="logo" href="#">MOON<span>.</span></a>
+  <span>© 2026 MOON Store. Barcha huquqlar himoyalangan.</span>
+  <span>Instagram · Telegram · Facebook</span>
+</footer>
+
+<div class="overlay" id="cartOverlay">
+  <aside class="cart-panel">
+
+    <div class="cart-head">
+      <h2>Savatingiz</h2>
+      <button class="close" id="closeCart">×</button>
+    </div>
+
+    <div class="cart-items" id="cartItems"></div>
+
+    <div class="cart-bottom">
+      <div class="total">
+        <span>Jami:</span>
+        <span id="cartTotal">0 so‘m</span>
+      </div>
+
+      <button class="primary-btn checkout" id="checkoutBtn">
+        Buyurtma berish →
+      </button>
+
+      <div class="cart-note">Buyurtma berish demo rejimida ishlaydi.</div>
+    </div>
+
+  </aside>
+</div>
+
+<div class="modal" id="checkoutModal">
+  <div class="modal-box">
+    <button class="modal-close" id="closeModal">×</button>
+
+    <div class="eyebrow">Deyarli tayyor</div>
+    <h2>Buyurtma ma’lumotlari</h2>
+
+    <p>
+      Bu demo do‘kon. Haqiqiy buyurtmalarni qabul qilish uchun
+      backend va to‘lov tizimini ulash kerak.
+    </p>
+
+    <form id="checkoutForm">
+      <input required placeholder="Ism-familiya">
+      <input required type="tel" placeholder="Telefon raqami">
+      <input required placeholder="Yetkazish manzili">
+
+      <button class="primary-btn" style="width:100%;justify-content:center">
+        Tasdiqlash →
+      </button>
+    </form>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
